@@ -171,7 +171,7 @@ app.route(
   }),
 );
 
-export default app; // 适用于 Bun、Deno、Node、Cloudflare Workers 等
+export default app; // 适用于 Bun、Deno、Cloudflare Workers 等；Node.js 上请用 @hono/node-server 的 serve(app) 启动
 ```
 
 ### Express

@@ -199,13 +199,13 @@ deno add jsr:@theogony/venus-core
 
 | 包名             | 是否必需 | 说明                                                  |
 | ---------------- | -------- | ----------------------------------------------------- |
-| `hono` ^4.13.18  | 可选     | 用于 Hono 适配器（`@theogony/venus-core/hono`）       |
+| `hono` ^5.0.3    | 可选     | 用于 Hono 适配器（`@theogony/venus-core/hono`）       |
 | `express` ^5.3.0 | 可选     | 用于 Express 适配器（`@theogony/venus-core/express`） |
 | `h3` ^1.15.11    | 可选     | 用于 Nitro 适配器（`@theogony/venus-core/nitro`）     |
 
 ### 运行时支持
 
-- **Node.js** >= 22.0.0
+- **Node.js** >= 22.12.0
 - **Bun**（推荐用于开发/测试）
 - **Deno**、**Cloudflare Workers**（Hono 适配器）
 - **Nitro / Nuxt** 服务端路由（Nitro 适配器）

@@ -171,7 +171,7 @@ app.route(
   }),
 );
 
-export default app; // Works with Bun, Deno, Node, Cloudflare Workers, etc.
+export default app; // Works with Bun, Deno, Cloudflare Workers, etc. On Node.js, serve it with `serve(app)` from `@hono/node-server`.
 ```
 
 ### Express

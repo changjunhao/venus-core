@@ -199,13 +199,13 @@ Core dependencies (`openai`, `@anthropic-ai/sdk`, `@google/genai`, `zod`, `vecto
 
 | Package          | Required | Notes                                                |
 | ---------------- | -------- | ---------------------------------------------------- |
-| `hono` ^4.13.18  | Optional | For Hono adapter (`@theogony/venus-core/hono`)       |
+| `hono` ^5.0.3    | Optional | For Hono adapter (`@theogony/venus-core/hono`)       |
 | `express` ^5.3.0 | Optional | For Express adapter (`@theogony/venus-core/express`) |
 | `h3` ^1.15.11    | Optional | For Nitro adapter (`@theogony/venus-core/nitro`)     |
 
 ### Runtime Support
 
-- **Node.js** >= 22.0.0
+- **Node.js** >= 22.12.0
 - **Bun** (recommended for development/testing)
 - **Deno**, **Cloudflare Workers** (Hono adapter)
 - **Nitro / Nuxt** server routes (Nitro adapter)
