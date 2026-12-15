@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.19.0] - 2026-12-15
+
+### Changed
+
+- **Hono v5 upgrade (peer requirement change)**: the optional `hono` peer
+  requirement moves from ^4.13.18 to ^5.0.3. Hono v5 is ESM-only, so consuming
+  the CJS build of `@theogony/venus-core/hono` relies on `require(esm)`,
+  available since Node.js 22.12. The adapter source is unchanged and verified
+  against hono 5.0.3 (routing, JSON responses, SSE / JSON Lines streaming,
+  cancellation) on both Node and Bun.
+- **Node.js requirement raised to `>=22.12.0`** (from `>=22.0.0`) to match the
+  hono v5 ESM-only constraint above.
+- Dependency updates: `openai` ^7.74.1, `@google/genai` ^3.9.0, and
+  `@anthropic-ai/sdk` ^1.21.0, alongside development tooling. README peer
+  dependency tables and runtime support refreshed; usage guides now note that
+  serving the Hono app on Node.js requires `serve(app)` from
+  `@hono/node-server`, since hono v5 ships runtime adapters as separate
+  packages.
+
 ## [0.18.0] - 2026-11-14
 
 ### Added
